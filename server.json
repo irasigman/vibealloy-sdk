@@ -7,27 +7,16 @@
     "url": "https://github.com/irasigman/vibealloy-sdk",
     "source": "github"
   },
-  "version": "0.12.1",
+  "version": "0.12.2",
   "websiteUrl": "https://vibealloy.app",
   "packages": [
     {
-      "registryType": "npm",
-      "identifier": "vibealloy-sdk",
-      "version": "0.12.1",
-      "runtimeHint": "npx",
+      "registryType": "mcpb",
+      "identifier": "https://github.com/irasigman/vibealloy-sdk/releases/download/v0.12.2/vibealloy.mcpb",
+      "fileSha256": "da03b5d597204b92ddbd571c7865163808fe49879f04e4f7c48e4440a097787c",
       "transport": {
         "type": "stdio"
-      },
-      "packageArguments": [
-        {
-          "type": "positional",
-          "value": "mcp"
-        },
-        {
-          "type": "positional",
-          "value": "--session"
-        }
-      ]
+      }
     }
   ]
 }
