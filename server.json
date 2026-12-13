@@ -1,0 +1,33 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.irasigman/vibealloy",
+  "title": "Vibe Alloy",
+  "description": "Discover granted connections and activate local CLIs without returning secrets.",
+  "repository": {
+    "url": "https://github.com/irasigman/vibealloy-sdk",
+    "source": "github"
+  },
+  "version": "0.12.1",
+  "websiteUrl": "https://vibealloy.app",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "vibealloy-sdk",
+      "version": "0.12.1",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        },
+        {
+          "type": "positional",
+          "value": "--session"
+        }
+      ]
+    }
+  ]
+}

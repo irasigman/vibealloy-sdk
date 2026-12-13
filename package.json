@@ -1,0 +1,38 @@
+{
+  "name": "vibealloy-sdk",
+  "version": "0.12.1",
+  "mcpName": "io.github.irasigman/vibealloy",
+  "description": "Load your Vibe Alloy secrets into the running process as environment variables.",
+  "homepage": "https://vibealloy.app",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.mjs"
+    },
+    "./load": "./load.mjs",
+    "./package.json": "./package.json"
+  },
+  "types": "./index.d.ts",
+  "bin": {
+    "vibealloy": "cli.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "index.d.ts",
+    "load.mjs",
+    "cli.mjs",
+    "shell.bash",
+    "usage.mjs",
+    "discovery.mjs",
+    "mcp.mjs",
+    "README.md",
+    "AGENTS.md"
+  ],
+  "engines": {
+    "node": ">=20.6"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}
